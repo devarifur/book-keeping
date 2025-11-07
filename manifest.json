@@ -1,0 +1,911 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "BookKeepr \u2013 Bookkeeping & Accounting Service Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kit.baliniz.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm - Contact Form",
+            "screenshot": "screenshots\/metform-contact-form.jpg",
+            "source": "templates\/metform-contact-form.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/metform-contact-form\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/single-post\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/404-page\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm - Newsletter Form",
+            "screenshot": "screenshots\/metform-newsletter-form.jpg",
+            "source": "templates\/metform-newsletter-form.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/metform-newsletter-form\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer 2",
+            "screenshot": "screenshots\/footer-2.jpg",
+            "source": "templates\/footer-2.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/footer-2\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer 1",
+            "screenshot": "screenshots\/footer-1.jpg",
+            "source": "templates\/footer-1.json",
+            "preview_url": "https:\/\/kit.baliniz.com\/bookkeepr\/template-kit\/footer-1\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.13.4",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "2.6.1",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegtheme"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.3.2",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "hero-bg.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/hero-bg-800x287.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 10849,
+            "dimensions": [
+                2881,
+                1034
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/kit.baliniz.com\/bookkeepr\/"
+        },
+        {
+            "filename": "image-U5BB8Q2.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-U5BB8Q2-800x448.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 172599,
+            "dimensions": [
+                1600,
+                895
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-U5BB8Q2"
+        },
+        {
+            "filename": "image-NR3HJ7H.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-NR3HJ7H-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 127472,
+            "dimensions": [
+                1600,
+                1068
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NR3HJ7H"
+        },
+        {
+            "filename": "mature-businessman-standing-in-an-office-arms-cros-3A5WZ92.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2020\/12\/mature-businessman-standing-in-an-office-arms-cros-3A5WZ92-600x750.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 300607,
+            "dimensions": [
+                1024,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3A5WZ92"
+        },
+        {
+            "filename": "business-people-in-office-DXDXYLP.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2020\/12\/business-people-in-office-DXDXYLP-600x401.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 313052,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DXDXYLP"
+        },
+        {
+            "filename": "image-TGWUKXX.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-TGWUKXX-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 173373,
+            "dimensions": [
+                1600,
+                1068
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-TGWUKXX"
+        },
+        {
+            "filename": "business-partners-in-meeting.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2020\/12\/business-partners-in-meeting-600x400.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 450358,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-MURE6JZ"
+        },
+        {
+            "filename": "image-WC7U3RT.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-WC7U3RT-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 178709,
+            "dimensions": [
+                1600,
+                1067
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WC7U3RT"
+        },
+        {
+            "filename": "image-W2YSNE3.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-W2YSNE3-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 258892,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-W2YSNE3"
+        },
+        {
+            "filename": "image-GYJF4NA.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-GYJF4NA-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 220748,
+            "dimensions": [
+                1600,
+                1067
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GYJF4NA"
+        },
+        {
+            "filename": "small-business-owners-startup-and-e-commerce-conce-83S5W35.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2020\/12\/small-business-owners-startup-and-e-commerce-conce-83S5W35-600x600.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 99025,
+            "dimensions": [
+                1024,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-83S5W35"
+        },
+        {
+            "filename": "image-RQQKWAS.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-RQQKWAS-800x529.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 177984,
+            "dimensions": [
+                1600,
+                1058
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-RQQKWAS"
+        },
+        {
+            "filename": "logo-01.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-01.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2942,
+            "dimensions": [
+                497,
+                97
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.logotouse.com\/"
+        },
+        {
+            "filename": "logo-02.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-02.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 1655,
+            "dimensions": [
+                462,
+                97
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.logotouse.com\/"
+        },
+        {
+            "filename": "logo-03.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-03.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2952,
+            "dimensions": [
+                527,
+                97
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.logotouse.com\/"
+        },
+        {
+            "filename": "logo-05.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-05.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2860,
+            "dimensions": [
+                456,
+                97
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.logotouse.com\/"
+        },
+        {
+            "filename": "logo-06.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-06.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2914,
+            "dimensions": [
+                464,
+                97
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.logotouse.com\/"
+        },
+        {
+            "filename": "logo-07.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-07.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 2598,
+            "dimensions": [
+                417,
+                97
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.logotouse.com\/"
+        },
+        {
+            "filename": "logo-08.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-08.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 3524,
+            "dimensions": [
+                670,
+                97
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.logotouse.com\/"
+        },
+        {
+            "filename": "signature.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/signature.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 4478,
+            "dimensions": [
+                500,
+                209
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/kit.baliniz.com\/bookkeepr\/"
+        },
+        {
+            "filename": "award2.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/award2.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 4953,
+            "dimensions": [
+                287,
+                141
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/kit.baliniz.com\/bookkeepr\/"
+        },
+        {
+            "filename": "image-ZFYNPMH.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-ZFYNPMH-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 163815,
+            "dimensions": [
+                1024,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-ZFYNPMH"
+        },
+        {
+            "filename": "image-VUD5H2L.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-VUD5H2L-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 140249,
+            "dimensions": [
+                1024,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-VUD5H2L"
+        },
+        {
+            "filename": "image-J78QT7W.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-J78QT7W-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 226981,
+            "dimensions": [
+                1024,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-J78QT7W"
+        },
+        {
+            "filename": "image-2AHVRNQ.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/image-2AHVRNQ-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 151993,
+            "dimensions": [
+                1024,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-2AHVRNQ"
+        },
+        {
+            "filename": "image-839SQF2.jpg",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/04\/image-839SQF2-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 203431,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-839SQF2"
+        },
+        {
+            "filename": "element-bg.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/04\/element-bg-800x874.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 6003,
+            "dimensions": [
+                847,
+                925
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/kit.baliniz.com\/bookkeepr"
+        },
+        {
+            "filename": "logo-bookkeepr.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/logo-bookkeepr.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 2772,
+            "dimensions": [
+                411,
+                64
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/kit.baliniz.com\/bookkeepr"
+        },
+        {
+            "filename": "bookkeepr-logo.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2023\/03\/bookkeepr-logo.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 2434,
+            "dimensions": [
+                345,
+                64
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/kit.baliniz.com\/bookkeepr"
+        },
+        {
+            "filename": "logo@2x-1.png",
+            "thumbnail_url": "https:\/\/kit.baliniz.com\/bookkeepr\/wp-content\/uploads\/sites\/6\/2020\/12\/logo@2x-1.png",
+            "templates": [
+                {
+                    "source": "templates\/footer-2.json",
+                    "name": "Footer 2"
+                },
+                {
+                    "source": "templates\/footer-1.json",
+                    "name": "Footer 1"
+                }
+            ],
+            "filesize": 4866,
+            "dimensions": [
+                324,
+                78
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/kit.baliniz.com\/bookkeepr"
+        }
+    ]
+}
